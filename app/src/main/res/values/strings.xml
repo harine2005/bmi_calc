@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">bmi_calc</string>
+    <string name="your_result">Your Result</string>
+    <string name="calculate_bmi">Calculate BMI</string>
+    <string name="height_cm">Height (cm)</string>
+    <string name="weight_kg">Weight (kg)</string>
+    <string name="bmi_calculator">BMI Calculator</string>
+</resources>
